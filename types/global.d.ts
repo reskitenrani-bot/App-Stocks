@@ -73,6 +73,13 @@ declare global {
         email: string;
     };
 
+    type UserForNewsEmail = {
+        id: string;
+        name: string;
+        email: string;
+    };
+
+
     type Stock = {
         symbol: string;
         name: string;
